@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="action_borc_sil" type="id" />
+    <item name="action_borc_ekle" type="id" />
+    <item name="recyclerDaireler" type="id" />
+    <item name="recyclerDairelerr" type="id" />
+    <item name="btnSirala" type="id" />
+    <item name="edtSifre" type="id" />
+    <item name="tvDaireNo" type="id" />
+    <item name="cardView" type="id" />
+    <item name="tvBorcDurumu" type="id" />
+</resources>

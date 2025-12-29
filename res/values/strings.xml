@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">AidatTakip</string>
+    <string name="da_re_5">DAİRE 5</string>
+    <string name="da_re_1">DAİRE 1</string>
+    <string name="todo">TODO</string>
+    <string name="g_r_yap">GİRİŞ YAP</string>
+    <string name="kullan_c_ad">Kullanıcı Adı</string>
+</resources>

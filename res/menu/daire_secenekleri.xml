@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/action_isim_duzenle"
+        android:title="✏️ Karakteri Düzenle" />
+
+    <item
+        android:id="@+id/action_borc_ekle"
+        android:title="➕ Borç Ekle" />
+
+    <item
+        android:id="@+id/action_borc_cikar"
+        android:title="➖ Borç Düş" />
+
+    <item
+        android:id="@+id/action_borc_sil"
+        android:title="✅ Borcu Sıfırla" />
+
+</menu>
